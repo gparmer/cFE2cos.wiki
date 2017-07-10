@@ -26,3 +26,5 @@
 * Find addresses of said symbols in the COS symbol table and link them
 * Enter the object's symbols into the system table
 
+## Approaches
+Our current approach is to run the object through `cos_linker` and then parse it rather than dealing with ELF itself.
